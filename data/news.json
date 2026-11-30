@@ -1,5 +1,16 @@
 [
   {
+    "id": "3f451f99e50cdf925e7d",
+    "title": "Сменили прописку - Ведомости Законодательного Собрания Новосибирской области",
+    "summary": "Сменили прописку Ведомости Законодательного Собрания Новосибирской области",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5Z1N0MUw3cU1rN1ExVXZQVmdYZkhyUnhFekJNWkdVSmZESWgwWnZ1RlhlSmhweTc4SzJCR0hHR2lzN0RlZHZWWFA1d2RTdGFMWVlUZEZIcXU2TlVqb1d5dWlqU3Y?oc=5",
+    "source": "Ведомости Законодательного Собрания Новосибирской области",
+    "category": "Новосибирская область",
+    "published_at": "2026-11-29T19:05:01+00:00",
+    "image": "",
+    "collected_at": "2026-11-30T00:13:10.343575+00:00"
+  },
+  {
     "id": "b098013b26e3e5716b88",
     "title": "В Новосибирской области стартует этап конкурса для бизнесменов - Национальные проекты России",
     "summary": "В Новосибирской области стартует этап конкурса для бизнесменов Национальные проекты России",
@@ -8,7 +19,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T15:07:41+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:21.325853+00:00"
+    "collected_at": "2026-11-30T00:13:11.512789+00:00"
   },
   {
     "id": "b783e858399a5bb50296",
@@ -19,7 +30,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T14:06:00+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:22.922386+00:00"
+    "collected_at": "2026-11-30T00:13:09.392429+00:00"
   },
   {
     "id": "6349d11d6a76d9fd8b96",
@@ -30,7 +41,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T13:51:37+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:24.704288+00:00"
+    "collected_at": "2026-11-30T00:13:14.356439+00:00"
   },
   {
     "id": "6b45f48104e57a1fedc3",
@@ -41,7 +52,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T13:34:31+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:22.794427+00:00"
+    "collected_at": "2026-11-30T00:13:11.161636+00:00"
   },
   {
     "id": "059930e8c0972cc8dbf5",
@@ -62,8 +73,10 @@
     "source": "ЧС-ИНФО",
     "category": "Новосибирская область",
     "published_at": "2026-11-29T13:20:24+00:00",
-    "image": "",
-    "collected_at": "2026-11-29T17:50:21.466138+00:00"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Historic_fire_engines_at_Fawley_Emergency_Services_Day_2026_06.jpg/1280px-Historic_fire_engines_at_Fawley_Emergency_Services_Day_2026_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "collected_at": "2026-11-30T00:13:09.732011+00:00",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Historic_fire_engines_at_Fawley_Emergency_Services_Day_2026_06.jpg",
+    "image_credit": "Wikimedia Commons · HJ Mitchell · CC BY 4.0"
   },
   {
     "id": "c96b5959443a87c800a9",
@@ -74,7 +87,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T12:21:00+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Indigenous_buffalo_agriculture.jpg/1280px-Indigenous_buffalo_agriculture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T17:50:23.358957+00:00",
+    "collected_at": "2026-11-30T00:13:12.818190+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Indigenous_buffalo_agriculture.jpg",
     "image_credit": "Wikimedia Commons · mxwegele Sasin Tipchai · CC0"
   },
@@ -87,7 +100,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T11:56:23+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:40.389755+00:00"
+    "collected_at": "2026-11-30T00:13:32.420999+00:00"
   },
   {
     "id": "5522e7985a914a42ef8c",
@@ -98,7 +111,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T11:56:00+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:23.070353+00:00"
+    "collected_at": "2026-11-30T00:13:12.185515+00:00"
   },
   {
     "id": "47ccaf6fa96d06b4e75c",
@@ -109,7 +122,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T11:29:00+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:22.427908+00:00"
+    "collected_at": "2026-11-30T00:13:10.858929+00:00"
   },
   {
     "id": "537bf14be172e6c3ec0d",
@@ -131,7 +144,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T10:36:05+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/3000WSP_final_3.JPG/1280px-3000WSP_final_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T17:50:24.281421+00:00",
+    "collected_at": "2026-11-30T00:13:13.666839+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:3000WSP_final_3.JPG",
     "image_credit": "Wikimedia Commons · Krzysztof Mizera · CC BY 3.0"
   },
@@ -144,7 +157,7 @@
     "category": "Купино",
     "published_at": "2026-11-29T10:17:31+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Road_building-Hungary-1.jpg/1280px-Road_building-Hungary-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T17:50:13.881011+00:00",
+    "collected_at": "2026-11-30T00:13:03.529408+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Road_building-Hungary-1.jpg",
     "image_credit": "Wikimedia Commons · Snr. László Szalai · Public domain"
   },
@@ -157,7 +170,18 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T10:12:00+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:21.736406+00:00"
+    "collected_at": "2026-11-30T00:13:10.198816+00:00"
+  },
+  {
+    "id": "881e869b9a20f22ff566",
+    "title": "Аварийный выход попытался открыть пассажир самолета в небе над Новосибирском - Все новости Новосибирской области",
+    "summary": "Аварийный выход попытался открыть пассажир самолета в небе над Новосибирском Все новости Новосибирской области",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlJhN0VtWkRXbWxVaDh6cDJxaEJWNUJ6TTZwbmc5dDJxQ3VZc1ZLWVFQNUU1dHkwU0ctcEtrZ1h1Y0Nab0puN0g3a1loTkVTbmVVUHZmUTRYNTJ2a05BYzNUZF9HZTNOanAyZEFsZ09QeFpBM1BTZzFaLTByc3g2Wk9iNlJKMUJFcWtZSFVKYWNST19namZJSUkxWXQtVnPSAacBQVVfeXFMTlltMUNMc3M2M3dwUDd5cFk5RFItYkJtV1BEcVNLQmJUWVFFZnU0MGhkTjBGNG1lUzlRY3RhM1N0Rm41MDVFTDRjYk1icVRLdG9YU0Z3RFd6TUpYVTYxazNLNTdIc01vUmF0MnJldFVyWUVWLVZsYkJ4N1JWZ0pRVzFfQlQtRi1udUhUeFlWT3l4YVZrSlVKeXZCREhCdUVYM1JjWjV2SEU?oc=5",
+    "source": "Все новости Новосибирской области",
+    "category": "Новосибирская область",
+    "published_at": "2026-11-29T09:57:55+00:00",
+    "image": "",
+    "collected_at": "2026-11-30T00:13:25.258467+00:00"
   },
   {
     "id": "5695c8c0d1acde226253",
@@ -168,7 +192,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T09:49:56+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Formula_one.jpg/1280px-Formula_one.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T17:50:40.136231+00:00",
+    "collected_at": "2026-11-30T00:13:33.317427+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Formula_one.jpg",
     "image_credit": "Wikimedia Commons · Rick Dikeman · CC BY-SA 3.0"
   },
@@ -181,7 +205,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T09:34:00+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:38.459343+00:00"
+    "collected_at": "2026-11-30T00:13:31.598626+00:00"
   },
   {
     "id": "2933882bf676d2051341",
@@ -192,7 +216,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T09:07:00+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:22.048691+00:00"
+    "collected_at": "2026-11-30T00:13:12.546943+00:00"
   },
   {
     "id": "6dfb0da68ff26c24840f",
@@ -202,8 +226,10 @@
     "source": "НДН.Инфо",
     "category": "Новосибирская область",
     "published_at": "2026-11-29T08:09:45+00:00",
-    "image": "",
-    "collected_at": "2026-11-29T17:50:21.590195+00:00"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/DPW_works_to_quickly_remove_snow_and_ice_during_winter_weather_%286471570%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "collected_at": "2026-11-30T00:13:09.854319+00:00",
+    "image_page": "https://commons.wikimedia.org/wiki/File:DPW_works_to_quickly_remove_snow_and_ice_during_winter_weather_(6471570).jpg",
+    "image_credit": "Wikimedia Commons · U.S. Army USAGW by [null Courtesy] · Public domain"
   },
   {
     "id": "7410fbaf458c345e2137",
@@ -213,8 +239,10 @@
     "source": "ФедералПресс",
     "category": "Новосибирская область",
     "published_at": "2026-11-29T07:59:00+00:00",
-    "image": "",
-    "collected_at": "2026-11-29T08:46:16.518063+00:00"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Fat_bike.jpg/1280px-Fat_bike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "collected_at": "2026-11-29T08:46:16.518063+00:00",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Fat_bike.jpg",
+    "image_credit": "Wikimedia Commons · Anthony DeLorenzo https://www.flickr.com/photos/delorenzo/ · CC BY-SA 2.0"
   },
   {
     "id": "322a9e1606992fdc3714",
@@ -225,7 +253,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T07:45:00+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:23.583330+00:00"
+    "collected_at": "2026-11-30T00:13:12.703028+00:00"
   },
   {
     "id": "8f81f6bb396a3fccdecf",
@@ -236,7 +264,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T07:44:46+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:22.177541+00:00"
+    "collected_at": "2026-11-30T00:13:10.712987+00:00"
   },
   {
     "id": "db8e0fa72575d6adc928",
@@ -247,7 +275,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T07:39:27+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:23.722317+00:00"
+    "collected_at": "2026-11-30T00:13:12.332100+00:00"
   },
   {
     "id": "53547dce84fb0fdba8cb",
@@ -269,7 +297,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T06:55:04+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:24.018275+00:00"
+    "collected_at": "2026-11-30T00:13:12.932046+00:00"
   },
   {
     "id": "eee023ceef8dc4f9fd02",
@@ -280,7 +308,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T06:30:52+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:21.877130+00:00"
+    "collected_at": "2026-11-30T00:13:10.535663+00:00"
   },
   {
     "id": "8fc176f53d8269bdf5d8",
@@ -291,7 +319,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T05:44:00+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:41.275370+00:00"
+    "collected_at": "2026-11-30T00:13:33.911778+00:00"
   },
   {
     "id": "89a0dbeafcfb8cb6373a",
@@ -302,7 +330,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T05:20:00+00:00",
     "image": "",
-    "collected_at": "2026-11-29T08:46:18.868189+00:00"
+    "collected_at": "2026-11-30T00:13:34.701182+00:00"
   },
   {
     "id": "847fa004ef620f809b92",
@@ -313,7 +341,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T05:09:25+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:22.670960+00:00"
+    "collected_at": "2026-11-30T00:13:11.375385+00:00"
   },
   {
     "id": "ec0e265ad7418f64ba77",
@@ -337,7 +365,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T03:35:00+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:23.895054+00:00"
+    "collected_at": "2026-11-30T00:13:14.900113+00:00"
   },
   {
     "id": "7d076347ba12407cd365",
@@ -361,7 +389,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T03:13:17+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:38.587535+00:00"
+    "collected_at": "2026-11-30T00:13:31.773331+00:00"
   },
   {
     "id": "88c0c1f5eef3d208d539",
@@ -385,7 +413,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-29T01:17:25+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:31.324034+00:00"
+    "collected_at": "2026-11-30T00:13:22.516066+00:00"
   },
   {
     "id": "8e07c88292ba3ebe36ab",
@@ -408,8 +436,10 @@
     "source": "Все новости Новосибирской области",
     "category": "Новосибирская область",
     "published_at": "2026-11-29T00:08:15+00:00",
-    "image": "",
-    "collected_at": "2026-11-29T17:50:31.900942+00:00"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Portland_snow_biking_WP.jpg/1280px-Portland_snow_biking_WP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "collected_at": "2026-11-30T00:13:21.996666+00:00",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Portland_snow_biking_WP.jpg",
+    "image_credit": "Wikimedia Commons · Sam Beebe · CC BY 2.0"
   },
   {
     "id": "69bbfec2b7892f5d1a2c",
@@ -433,7 +463,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-28T15:21:58+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Common_hop_on_former_factory_wall%2C_Ursus_%28Warsaw%29%2C_2024-07-20.jpg/1280px-Common_hop_on_former_factory_wall%2C_Ursus_%28Warsaw%29%2C_2024-07-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T08:46:18.637711+00:00",
+    "collected_at": "2026-11-30T00:13:14.210053+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Common_hop_on_former_factory_wall,_Ursus_(Warsaw),_2024-07-20.jpg",
     "image_credit": "Wikimedia Commons · Radomianin · CC BY-SA 4.0"
   },
@@ -446,7 +476,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-28T14:42:50+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Cariani_-_A_Concert_-_Google_Art_Project.jpg/1280px-Cariani_-_A_Concert_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T17:50:39.765701+00:00",
+    "collected_at": "2026-11-30T00:13:32.690307+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Cariani_-_A_Concert_-_Google_Art_Project.jpg",
     "image_credit": "Wikimedia Commons · Giovanni Cariani · Public domain"
   },
@@ -514,6 +544,17 @@
     "collected_at": "2026-11-29T08:46:19.827912+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:In_Siberia_(11443073793).jpg",
     "image_credit": "Wikimedia Commons · Clay Gilliland · CC BY-SA 2.0"
+  },
+  {
+    "id": "ceb4b89d5b4bf1de21f4",
+    "title": "В Новосибирске спасатели проваливались под лед ради спасения пса - Все новости Новосибирской области",
+    "summary": "В Новосибирске спасатели проваливались под лед ради спасения пса Все новости Новосибирской области",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOHBiOXM5QWlVRkZJbVdmMHlrWWpsbHpITTQ5aDFwRnp3ZlFicjFveTFVQmw4ZFRfMmN1aHZNOFRVWEVZYW05dTJNSjAxTXNIQlBLc1dTTGdJaGpaekpqQS1yTkJCaFFycC1Hc2NUR0xwa2pxREZtQk1zMDNJWHF6Qy1MWVp6b08tNkQxLdIBlAFBVV95cUxNeXNPZHdWOTdxb2RsYmZrQ2EwOHFXcVpxbGYzWG1hbll4NmdSR1kyZngzYmhCSEZCSGF1U01wSnhxTmxiRVhNcDVKR18yZUdwU0k0dGZHckdmT0JLNWVrME5xel9hY3ZzUUgzcGpFY3RtT21SMXpZWEpKcGdzZS1RdmxSWjZjX1YxQmZ0ZzhPYjlPekh4?oc=5",
+    "source": "Все новости Новосибирской области",
+    "category": "Новосибирская область",
+    "published_at": "2026-11-28T10:47:02+00:00",
+    "image": "",
+    "collected_at": "2026-11-30T00:13:23.696800+00:00"
   },
   {
     "id": "cbae545a11a9d3ceb1bb",
@@ -615,7 +656,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-28T07:17:23+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Road_construction_in_tea_plantation_JEG9547.jpg/1280px-Road_construction_in_tea_plantation_JEG9547.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T17:50:38.855040+00:00",
+    "collected_at": "2026-11-30T00:13:31.918559+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Road_construction_in_tea_plantation_JEG9547.jpg",
     "image_credit": "Wikimedia Commons · PJeganathan · CC BY-SA 4.0"
   },
@@ -628,7 +669,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-28T07:16:00+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Siberia_occidentale%2C_grembiule_maschile%2C_xix-xx_secolo.jpg/1280px-Siberia_occidentale%2C_grembiule_maschile%2C_xix-xx_secolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T00:38:16.233920+00:00",
+    "collected_at": "2026-11-30T00:13:34.935886+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Siberia_occidentale,_grembiule_maschile,_xix-xx_secolo.jpg",
     "image_credit": "Wikimedia Commons · Sailko · CC BY 3.0"
   },
@@ -641,7 +682,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-28T06:50:10+00:00",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/DPW_works_to_quickly_remove_snow_and_ice_during_winter_weather_%286471571%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "collected_at": "2026-11-29T17:50:37.809705+00:00",
+    "collected_at": "2026-11-30T00:13:31.323044+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:DPW_works_to_quickly_remove_snow_and_ice_during_winter_weather_(6471571).jpg",
     "image_credit": "Wikimedia Commons · U.S. Army USAGW by [null Courtesy] · Public domain"
   },
@@ -667,9 +708,20 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-28T05:30:29+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Preserved_fire_engines_at_Chichester_Emergency_Services_Day_2026_02.jpg/1280px-Preserved_fire_engines_at_Chichester_Emergency_Services_Day_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T17:50:30.645252+00:00",
+    "collected_at": "2026-11-30T00:13:20.257145+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Preserved_fire_engines_at_Chichester_Emergency_Services_Day_2026_02.jpg",
     "image_credit": "Wikimedia Commons · HJ Mitchell · CC BY 4.0"
+  },
+  {
+    "id": "0b9d68f0fd6baf67ea55",
+    "title": "Запертое дитя и больные женщины: спасатели в Новосибирске трижды вскрывали двери - Все новости Новосибирской области",
+    "summary": "Запертое дитя и больные женщины: спасатели в Новосибирске трижды вскрывали двери Все новости Новосибирской области",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjJudVMtYk95dl9DQlhibmR4R3RXZzRuTzE2RXlOQXlWdlJzOUJ5OHBBZC1XZUxOWGpxUVNTa2hBeUkzY01FaEhpWjY0NHZmOWFyY1BjVF9qRTBZME5ZZXQ0b0pGTG53NTNKUFZLeW9OeGdLVzd5VFZHRjItamRaVEFTeDBuMjRGRU1tcEkteW5icTFyS25yQmQyTHBVM2d2aXBoNlV4SdIBrwFBVV95cUxQQ3BFbWNJNW13YVF2QmNpbWlSYjk4Tnphc043cmo4cEpnNnFyZVFYMU1qMVVvcUdQNklpZDhhUWl5UG85UlU2QWowUmpnaTdiVlg5NnVMVW1tVjJzR095QVh6dFZxdE9ScDVOT0RMVENZaWNuVGdiM2ZqUVhwNjQwVE9CS0c2cGpENE5id3A1Sm5nZXplS1gtWVQzWXl3ZG83SXJtSHYzT3piMkVoVVJR?oc=5",
+    "source": "Все новости Новосибирской области",
+    "category": "Новосибирская область",
+    "published_at": "2026-11-28T05:15:11+00:00",
+    "image": "",
+    "collected_at": "2026-11-30T00:13:25.365330+00:00"
   },
   {
     "id": "81e8e2791902a0c494e1",
@@ -780,7 +832,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-28T03:01:50+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Emergency_Fire_and_Rescue_Academy_in_Zheleznogorsk_03.jpg/1280px-Emergency_Fire_and_Rescue_Academy_in_Zheleznogorsk_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T17:50:31.454742+00:00",
+    "collected_at": "2026-11-30T00:13:21.300413+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Emergency_Fire_and_Rescue_Academy_in_Zheleznogorsk_03.jpg",
     "image_credit": "Wikimedia Commons · MBH · CC BY-SA 4.0"
   },
@@ -840,8 +892,10 @@
     "source": "Все новости Новосибирской области",
     "category": "Новосибирская область",
     "published_at": "2026-11-28T01:11:41+00:00",
-    "image": "",
-    "collected_at": "2026-11-29T17:50:31.600354+00:00"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Winter_Cycling_-_geograph.org.uk_-_2814821.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "collected_at": "2026-11-30T00:13:21.548970+00:00",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Winter_Cycling_-_geograph.org.uk_-_2814821.jpg",
+    "image_credit": "Wikimedia Commons · Patrick Baldwin · CC BY-SA 2.0"
   },
   {
     "id": "aec3e6562d4fc54cfc3a",
@@ -874,7 +928,18 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-27T14:37:46+00:00",
     "image": "",
-    "collected_at": "2026-11-29T08:46:45.931422+00:00"
+    "collected_at": "2026-11-30T00:13:35.668872+00:00"
+  },
+  {
+    "id": "5ca62ecea8e8c1659542",
+    "title": "В Новосибирске восемь районных чиновников пострадали в ДТП - Все новости Новосибирской области",
+    "summary": "В Новосибирске восемь районных чиновников пострадали в ДТП Все новости Новосибирской области",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHF5NC1oSTEtX3o0em1ocFpWTm10Zmtid0NpMlY0UWFnbUs0SlU1UWc1VXI3ZmNDTFBRU25LOTVXVE02VkpKZVBEWEVPMWZMZEVGMHZja2pNQ0JZMEZTbWg0MDBCSE16RVZJcFR2eWJQQnZDU0Jfc2lySWhzRmFOdFF6cjRKd9IBjgFBVV95cUxOUmRaMlhuWlVxMDQtMlJaUEJzV3lFYjZwalMzc1g0WkJFaGtVelhramlWZmczMnRwQU42d2lBVUtRYkdXbHc0cFpacTVIakgyTlNIdnVEOEp4MHJGRkRiYVhHdXN6Q180NUtzcmNndW93alV5THVneUJIM2NUWVotSVhfT3I3cVRDc05IeE5B?oc=5",
+    "source": "Все новости Новосибирской области",
+    "category": "Новосибирская область",
+    "published_at": "2026-11-27T13:06:03+00:00",
+    "image": "",
+    "collected_at": "2026-11-30T00:13:26.100788+00:00"
   },
   {
     "id": "d89c67de63f51a94f338",
@@ -896,7 +961,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-27T12:59:23+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Cycling_kit_full_body_winter.jpg/1280px-Cycling_kit_full_body_winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-28T10:26:39.763729+00:00",
+    "collected_at": "2026-11-30T00:13:35.802492+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Cycling_kit_full_body_winter.jpg",
     "image_credit": "Wikimedia Commons · Adenosine Triphosphate · CC BY-SA 4.0"
   },
@@ -909,7 +974,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-27T12:18:02+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:31.752356+00:00"
+    "collected_at": "2026-11-30T00:13:21.840754+00:00"
   },
   {
     "id": "5df88bc104ed1054e2ca",
@@ -920,7 +985,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-27T11:55:29+00:00",
     "image": "",
-    "collected_at": "2026-11-29T17:50:30.910121+00:00"
+    "collected_at": "2026-11-30T00:13:20.782556+00:00"
   },
   {
     "id": "da24ff79d11aa3e9bc80",
@@ -931,7 +996,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-27T11:45:23+00:00",
     "image": "",
-    "collected_at": "2026-11-28T18:57:28.072322+00:00"
+    "collected_at": "2026-11-30T00:13:35.321400+00:00"
   },
   {
     "id": "5a6f83c5bf77b612d1e8",
@@ -1035,8 +1100,8 @@
     "source": "Континент Сибирь Online",
     "category": "Новосибирская область",
     "published_at": "2026-11-27T09:45:45+00:00",
-    "image": "",
-    "collected_at": "2026-11-29T08:46:18.408052+00:00"
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+    "collected_at": "2026-11-30T00:13:14.109476+00:00"
   },
   {
     "id": "18bab046191473442c95",
@@ -1047,7 +1112,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-27T09:40:00+00:00",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mumm_y_Nacha_en_H%C3%ADpica_Castell%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "collected_at": "2026-11-29T17:50:25.205097+00:00",
+    "collected_at": "2026-11-30T00:13:13.865612+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Mumm_y_Nacha_en_H%C3%ADpica_Castell%C3%B3n.jpg",
     "image_credit": "Wikimedia Commons · n~ · CC BY-SA 4.0"
   },
@@ -1059,8 +1124,8 @@
     "source": "Горсайт",
     "category": "Новосибирская область",
     "published_at": "2026-11-27T09:30:21+00:00",
-    "image": "",
-    "collected_at": "2026-11-29T17:50:41.785111+00:00"
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+    "collected_at": "2026-11-30T00:13:34.547264+00:00"
   },
   {
     "id": "898b6fa6e9a9d53e83db",
@@ -1104,7 +1169,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-27T08:47:52+00:00",
     "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T17:50:33.722436+00:00"
+    "collected_at": "2026-11-30T00:13:22.983976+00:00"
   },
   {
     "id": "6668e66075f3a4046519",
@@ -1198,7 +1263,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-27T08:00:00+00:00",
     "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T17:50:41.008381+00:00"
+    "collected_at": "2026-11-30T00:13:33.163132+00:00"
   },
   {
     "id": "85ab8a9cbd71672440e4",
@@ -1233,7 +1298,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-27T07:58:07+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Road_construction_Church_and_Elliot_Streets_downtown_Brattleboro_VT_July_2025_01.jpg/1280px-Road_construction_Church_and_Elliot_Streets_downtown_Brattleboro_VT_July_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T17:50:33.304359+00:00",
+    "collected_at": "2026-11-30T00:13:23.189305+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Road_construction_Church_and_Elliot_Streets_downtown_Brattleboro_VT_July_2025_01.jpg",
     "image_credit": "Wikimedia Commons · Artaxerxes · CC BY 4.0"
   },
@@ -1408,7 +1473,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-27T04:58:15+00:00",
     "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T08:46:16.733547+00:00"
+    "collected_at": "2026-11-30T00:13:14.013594+00:00"
   },
   {
     "id": "d56e2c16eafce9d3b1a7",
@@ -1419,7 +1484,7 @@
     "category": "Купино",
     "published_at": "2026-11-27T04:56:03+00:00",
     "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T17:50:14.000382+00:00"
+    "collected_at": "2026-11-30T00:13:03.742692+00:00"
   },
   {
     "id": "06a9063cec5b273f1ce3",
@@ -1433,6 +1498,17 @@
     "collected_at": "2026-11-27T08:30:08.139014+00:00"
   },
   {
+    "id": "bc1088d6669246081aad",
+    "title": "Андрей Травников назвал главные ошибки строительства спорткомплекса в Сосновом бору - Все новости Новосибирской области",
+    "summary": "Андрей Травников назвал главные ошибки строительства спорткомплекса в Сосновом бору Все новости Новосибирской области",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVS15c1otWmlrbkFoQjV1TklxdGpYdENKb0JBeW55WFdESnpEbFBjU2pQX0RYZDdQOHFSc0hhcjN5T21uem5RV3plSnVvWjdIUGlWS2Z1R1Q4WGtzWktpNzgwLURNUVFFWWxnQXp1ZjVsWjFROGpqZEhUTzVNLUZwUDdSMkdqRVkyUWYzM285T0haLWN4QzVUbU1iSTNkNS1DNWJ2d2VB0gGuAUFVX3lxTE1uSTRFQ2xwbU1nZnZBc1dnT2lpUnota3AzSUhTdjBkNWduelFPRjFJOXZHcnZfZHppcHJ2Zk5VRGtFVTdIc2RVcmZyM09XNXQtZ0JXZDlpRE92eGhlTW1hT1h3MlBDeGZhc011TUhwZlNiajJvX1NKaERFRTlKY3JNUWxoNWpFal9lcFczUkhOaGNkdkF6TDR0akx0NE45WHYyYllwd1liWHpoWGN0UQ?oc=5",
+    "source": "Все новости Новосибирской области",
+    "category": "Новосибирская область",
+    "published_at": "2026-11-27T04:48:12+00:00",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+    "collected_at": "2026-11-30T00:13:24.645594+00:00"
+  },
+  {
     "id": "01ba4f2c1903fa7175fb",
     "title": "В Новосибирской области двух мужчин отправили в СИЗО по делу о похищении человека - Сиб.фм..",
     "summary": "В Новосибирской области двух мужчин отправили в СИЗО по делу о похищении человека Сиб.фм..",
@@ -1442,6 +1518,17 @@
     "published_at": "2026-11-27T04:40:00+00:00",
     "image": "",
     "collected_at": "2026-11-27T08:30:11.179420+00:00"
+  },
+  {
+    "id": "d9f86eac9d6f68185ec8",
+    "title": "Травников заявил о штрафных санкциях за срыв сроков сдачи четвертого моста - Все новости Новосибирской области",
+    "summary": "Травников заявил о штрафных санкциях за срыв сроков сдачи четвертого моста Все новости Новосибирской области",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVS01aEwxTGNoZGNzZnMzWURKSEM3ODNLSEZsSjh0LWVSSURvV2hSd1Z1dkpwX0hxTGYyOWZBWEhDNlAwWG54U09Pb0xWX2pqX0FnUXIxZDRvaHE2NkN0dmRhV1JoTWV2VlpkRHJVZV9jWi1fa0ViaFdlUWFyYmNoMzUzaDBYSTh3SmhST0hIeG5SLWNZR0djRUo0eUJ3aV9zdGhGV9IBrAFBVV95cUxQd3VfQ1NqMWJOb21rRmhZb1FMTkNsWWZ0NTllMURwM3JuTzliMHB5Zmo3N1Y1TEc4czRRdjE0czJnYmhYQ1VlT1VlS2JjdFd0QTlldm9HQWgxZUc4VThwaDdBLWY2cE5UejNqRFVRbk5EdFBDWWRkYldCeUxXWWVFVW5BNm1jUzVYcEFFaXEwd3ZXQ2phWHh3MGJjZVZoRnhmT3FBUGdScWlEQWg1?oc=5",
+    "source": "Все новости Новосибирской области",
+    "category": "Новосибирская область",
+    "published_at": "2026-11-27T04:33:51+00:00",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+    "collected_at": "2026-11-30T00:13:25.547905+00:00"
   },
   {
     "id": "e05b801b0197f2516b4a",
@@ -1463,7 +1550,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-27T03:49:17+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Agriculture_and_the_farming_business_%281917%29_%2814586657598%29.jpg/1280px-Agriculture_and_the_farming_business_%281917%29_%2814586657598%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T00:38:21.231064+00:00",
+    "collected_at": "2026-11-30T00:13:23.582719+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Agriculture_and_the_farming_business_(1917)_(14586657598).jpg",
     "image_credit": "Wikimedia Commons · Internet Archive Book Images · No restrictions"
   },
@@ -1577,7 +1664,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-26T14:19:11+00:00",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Preserved_fire_engines_at_Chichester_Emergency_Services_Day_2026_04.jpg/1280px-Preserved_fire_engines_at_Chichester_Emergency_Services_Day_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "collected_at": "2026-11-29T17:50:37.935459+00:00",
+    "collected_at": "2026-11-30T00:13:31.464584+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Preserved_fire_engines_at_Chichester_Emergency_Services_Day_2026_04.jpg",
     "image_credit": "Wikimedia Commons · HJ Mitchell · CC BY 4.0"
   },
@@ -1624,6 +1711,17 @@
     "published_at": "2026-11-26T13:23:22+00:00",
     "image": "",
     "collected_at": "2026-11-26T15:14:40.403634+00:00"
+  },
+  {
+    "id": "6fabffc59fb24fbb4987",
+    "title": "В Новосибирске завершили благоустройство после замены теплосети на Кропоткина - Горсайт",
+    "summary": "В Новосибирске завершили благоустройство после замены теплосети на Кропоткина Горсайт",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0pPcUNzSjJFeHF5NmQ2NzF0M1FBWGlYR2duaC12TlY1WmRBamZJaFhtN3lfYjZIZUR0X2tNc1V2SF9rUk5Bd3lsZTBJdHczb01TMTlwcV9EaDg4NktDeS1QMHdnWmJXNVk3Vld1azJOemZTQVVCUngtbGpqcVJFSFVtNHpjQVQzSkFEOHNRSDN0NVNpTEkxeV9MdmpOV1FJMHFHVVdxd0JqaXVubFE?oc=5",
+    "source": "Горсайт",
+    "category": "Новосибирская область",
+    "published_at": "2026-11-26T13:20:17+00:00",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+    "collected_at": "2026-11-30T00:13:35.040517+00:00"
   },
   {
     "id": "13b04a91e6be2e76ff57",
@@ -1678,7 +1776,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-26T11:54:20+00:00",
     "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T00:38:22.802612+00:00"
+    "collected_at": "2026-11-30T00:13:25.107151+00:00"
   },
   {
     "id": "b51b9ae2efc5c3346eb4",
@@ -1788,7 +1886,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-26T10:18:25+00:00",
     "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T08:46:19.117601+00:00"
+    "collected_at": "2026-11-30T00:13:15.105983+00:00"
   },
   {
     "id": "f3da90395d6bf8fe6187",
@@ -1865,7 +1963,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-26T09:23:03+00:00",
     "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T17:50:32.421170+00:00"
+    "collected_at": "2026-11-30T00:13:22.844622+00:00"
   },
   {
     "id": "6c26aee8a847cf908af9",
@@ -2216,7 +2314,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-26T00:51:25+00:00",
     "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T17:50:41.646529+00:00"
+    "collected_at": "2026-11-30T00:13:34.157556+00:00"
   },
   {
     "id": "ca1425666e1f82c028e3",
@@ -2238,7 +2336,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-25T22:43:22+00:00",
     "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T00:38:22.181501+00:00"
+    "collected_at": "2026-11-30T00:13:24.055642+00:00"
   },
   {
     "id": "ce7bae1f9ed6aff781f3",
@@ -2304,7 +2402,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-25T13:21:44+00:00",
     "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T00:38:21.863274+00:00"
+    "collected_at": "2026-11-30T00:13:23.885619+00:00"
   },
   {
     "id": "e8507464365ddddffb7b",
@@ -2545,7 +2643,7 @@
     "category": "Новосибирская область",
     "published_at": "2026-11-25T09:17:48+00:00",
     "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T00:38:21.716466+00:00"
+    "collected_at": "2026-11-30T00:13:25.004871+00:00"
   },
   {
     "id": "cf725a493ea149fee9a3",
@@ -2605,6 +2703,17 @@
     "published_at": "2026-11-25T08:21:36+00:00",
     "image": "",
     "collected_at": "2026-11-26T05:02:18.709442+00:00"
+  },
+  {
+    "id": "01b336954c7b78c1b5b7",
+    "title": "Мемориал ликвидаторам ЧАЭС открыли на Монументе славы в Новосибирске - Все новости Новосибирской области",
+    "summary": "Мемориал ликвидаторам ЧАЭС открыли на Монументе славы в Новосибирске Все новости Новосибирской области",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTQ4S00xWGU4aV92MkhWb25kblhIdDdDRDdFZ0xQOGtrRF9iYmM3M0F4SVlaLUFIVmxZNVhhX2V4Z1BiNV9VZzRzRlc1SWJ0dTFYczh4aTZ1cGF2MUNZVXd5UDk2d0U1QjhCM2tEbXFZU1B2Ry1lMmNWTkRMa0ZpWjB5WDJoLXRiLWk4eXF0VGJ6ZkHSAZsBQVVfeXFMTmFfRkxNbmxuQzJRekRlM2JpMTFLR2s2bE55SG8zSGF1ZUozaktvYkZ0MTBYTHdTZEt2ajk3alJ6ZzJzdGJ3a2JCMzMweV94dGx3WW91UFFtcDgyNjlHMVNQd0Q2NEVOYmxHU3F4blNtMHFaMW1xMkxNZjFibGp4WG8zNVAxREN6UnRGTlpuN0RZVTEzcy1rdHBiVFU?oc=5",
+    "source": "Все новости Новосибирской области",
+    "category": "Новосибирская область",
+    "published_at": "2026-11-25T08:14:43+00:00",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+    "collected_at": "2026-11-30T00:13:25.735278+00:00"
   },
   {
     "id": "8c29f796ca97ef1ad048",
@@ -2783,104 +2892,5 @@
     "collected_at": "2026-11-29T17:50:39.497334+00:00",
     "image_page": "https://commons.wikimedia.org/wiki/File:Road_construction_Church_and_Elliot_Streets_downtown_Brattleboro_VT_July_2025_05.jpg",
     "image_credit": "Wikimedia Commons · Artaxerxes · CC BY 4.0"
-  },
-  {
-    "id": "ee3dfd427568907dca2e",
-    "title": "Худшее придорожное кафе в НСО закрыли у границы с Казахстаном - Все новости Новосибирской области",
-    "summary": "Худшее придорожное кафе в НСО закрыли у границы с Казахстаном Все новости Новосибирской области",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd1cycFJ3aFRuQ0JEZnUxVUxNa3E2aEc0ZjJzM1AtWlhXcDRXVTJqS1Y3NlZOYWcwNElzRk5FNDRQUmR1Zi1xSFliekFmQmtEcDVpMmJwd1RERGs1ckd6OHFGRk1ZTVpIbWhoQWNaZTU5RVVrWnVETVo1NjZwOHZTWWtrWGZ1dnNhOXBIWdIBlAFBVV95cUxNV0Zycl9uQkdnT3JiVzdaZVNjRmMwTTJjeFZzRUd0c2hMdUhaV3V1TmVpTXlKeGpFendQaGdpeDZ6anBud2JzRUQxNktPcEtld014SDhaNU85cHlLdk5SVWhWaU1rYmkzTUppTE1feVdxUmhDZ0lpRVpzMU1EcnlhT0FpM05tV01CSWtSaHBqd0x4OXI2?oc=5",
-    "source": "Все новости Новосибирской области",
-    "category": "Новосибирская область",
-    "published_at": "2026-11-25T04:33:35+00:00",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-26T23:52:45.658235+00:00"
-  },
-  {
-    "id": "89c22d72cc7780451404",
-    "title": "Легионер ХК «Сибирь» Эвандер Кейн дал первое интервью в Новосибирске - Все новости Новосибирской области",
-    "summary": "Легионер ХК «Сибирь» Эвандер Кейн дал первое интервью в Новосибирске Все новости Новосибирской области",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZE5tWFlXUVpoTGJtQ1dQRWdyZWNjN3J1NElybEZ4UnpLRjVHNjBaVktBR3dQYlVZRmRaOUdyNkFaeWJiWmhlNl9ZbTlVQzBnNGJQbFdWZzZ6eWJRNXU4cHlxTmR0ckViM2d6ejZQdDlXbzRsYzUxMmF0RnZURGpQOHJoZVlEQndQMVlqWE9aY9IBlwFBVV95cUxQYzczYVBfeG5NdkgtVUUycUhDa000anBCX2pCQ3Q1T1JYSmt1MGQ1ck8wYm00RjA4akhOSF9TY2czS3dIeVZLS2J4Qm5TWGRaVjNjVGFKMTVIYzlNNjlWTHc4VnVRMU1LcXE1MklINGV5SjYzUjRhQm9kMGJpa3pHMXRsV29vMXNmeWRjMVN6UU1GTGNvVlhJ?oc=5",
-    "source": "Все новости Новосибирской области",
-    "category": "Новосибирская область",
-    "published_at": "2026-11-25T04:00:29+00:00",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T17:50:30.360368+00:00"
-  },
-  {
-    "id": "7995f938c2d24c431927",
-    "title": "Более 70 участков для развития туризма есть в Новосибирской области - Искитимская газета",
-    "summary": "Более 70 участков для развития туризма есть в Новосибирской области Искитимская газета",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlYzdjlKVDNaMjRnbUNPLW5vVEVhdmVxQXdRaGV6TEc3aHN6U1Rna3BjaDBTVGwwUHdGY1pXZGJaeFZrRHBfTmwtaE84NzRSWHc2YWNCakpKNHFocXZjX19fQ0wtSmlpcGlXdUFhXy0wbk9sdUhMR0dFazJHVW1RUE15czVBUVFLU3EtVVA2ZnZJcHA2MXlzOU40anc?oc=5",
-    "source": "Искитимская газета",
-    "category": "Новосибирская область",
-    "published_at": "2026-11-25T03:51:46+00:00",
-    "image": "",
-    "collected_at": "2026-11-25T12:53:24.680445+00:00"
-  },
-  {
-    "id": "25cddafa8b6a09ee2452",
-    "title": "Тепло задержится в Новосибирской области до выходных - Сиб.фм..",
-    "summary": "Тепло задержится в Новосибирской области до выходных Сиб.фм..",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZTZYeVNyRjJZRDlVLWc4WGc3MU5DcVpWUjBySzVHSDhENzlmUDZ0NEVQYy1sb0xIRllGanU4RTBValRVbDZFYWxDMlcyOVdHYlpLMUpHbHZhZHZ2dWlIMFBaNjh5bVlnalVzd3NJY2FKSE8zd19vd3JTNmFzTFdDdTBNQ0l6eGY2Y0VVZm130gGTAUFVX3lxTE44NEwxcUV3WWV5WG9YcVE4OXBudXl0QVJYSzZERU9xaXB6dFpLcjFBUUxtUDB1UEpmVFZENWJLOHhRN2x1S0trZ3ZiVzZMVkk0TXB3bE1fb25ZY1FIWWFEOU1VZkNwQkx0UWV5WnpWRUNDS1NDLVBNZDJFeVpfaUVOMEt1MVZxb2RyRGRoWTZQRFU3bw?oc=5",
-    "source": "Сиб.фм..",
-    "category": "Новосибирская область",
-    "published_at": "2026-11-25T03:12:00+00:00",
-    "image": "",
-    "collected_at": "2026-11-25T12:53:25.323433+00:00"
-  },
-  {
-    "id": "bbc802b7b73a373df7f4",
-    "title": "«Россети» взялись за 352 бесхозных объекта в Новосибирской области - Новосибирские новости",
-    "summary": "«Россети» взялись за 352 бесхозных объекта в Новосибирской области Новосибирские новости",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHdPd2hSb05CcEtoY0lXS0xHb2M0Q3lpVWRITUdkOUxtQ3hlYjBYdnRhakRwTlE0ZVNWc1UwZjF4OHBGRngtNTg5UmZtRXpuaHZXc1RqWFBtV3pjVmNYRGVBTEk4aWhrT1JJUGdIbGU4OFEwMjdmbE5KRVRzZFItMXMzbTMtOWpRYjZuVWdsZC16U3E0S2c?oc=5",
-    "source": "Новосибирские новости",
-    "category": "Новосибирская область",
-    "published_at": "2026-11-25T02:59:18+00:00",
-    "image": "",
-    "collected_at": "2026-11-25T22:31:09.226360+00:00"
-  },
-  {
-    "id": "0d9067569764fc36d725",
-    "title": "В Новосибирской области привили от гриппа более 1,1 млн человек - Горсайт",
-    "summary": "В Новосибирской области привили от гриппа более 1,1 млн человек Горсайт",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZklmTUxIOExsZzdRak14anpZUmYtSnItT1BFWTl0YUt1WnRmcVNIQklDQWNReXdiNkZZWW8zTE1YZ2t0ZXE1b0t1YXowQ3d2dWRfTVFkY0RTSXNtUUM4V183VnpxXzF5TlZNZ095RXJDYkwwYUJQSDQ1YjZ4QUFGUUFhRWZWMUdWWGhiYmwxOWNKd2Z1RUgyUFN6cVBLQQ?oc=5",
-    "source": "Горсайт",
-    "category": "Новосибирская область",
-    "published_at": "2026-11-25T02:46:56+00:00",
-    "image": "",
-    "collected_at": "2026-11-25T12:53:24.308311+00:00"
-  },
-  {
-    "id": "baf1b4b7d8f9dced179e",
-    "title": "В Новосибирской области закрыли кафе из-за антисанитарии - Горсайт",
-    "summary": "В Новосибирской области закрыли кафе из-за антисанитарии Горсайт",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzdOMU1jV3NkYkc3X2JRbkkyTHkxWjRXR18xT3RJTC0weWpMam5iRkJiMXJERExYUDM5RkdKQXlJVXhyVGtNYU9VdzNQektmaEFsN2N3RUpDTUZNcVpCU0MyMWpRd3dzekVWY0FsYVhIQkx4eXdwS3ctZ2FCLWFlQlBZYzEwV0o2eS1nQTBVOVE?oc=5",
-    "source": "Горсайт",
-    "category": "Новосибирская область",
-    "published_at": "2026-11-25T02:24:07+00:00",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T17:50:38.972921+00:00"
-  },
-  {
-    "id": "376362d798717e9dd8b9",
-    "title": "В Новосибирске планируют ввести режим повышенной готовности из-за медведей - Горсайт",
-    "summary": "В Новосибирске планируют ввести режим повышенной готовности из-за медведей Горсайт",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkdTcFAxZnJ3eThrS2M4bEZPcmtRNVM5QjhadUhfbE1HWmo3dm9iajFZdW5JYjF6bDM1dHcxa2x2SmZfM3hfTlNlazliNC1wX1BDMDNIaUJMMmZIQlZIZHpNQVJKSHhhanRRSlctZ2kxOUV0ZXdoRUx5RE91UC1sSU80alFjVmdsSUdmSlNGUGlFd1lGeTNLTHpNQ2Zjc05tMUlaRVlDazZMZjNHS1ZvXzJxWQ?oc=5",
-    "source": "Горсайт",
-    "category": "Новосибирская область",
-    "published_at": "2026-11-25T01:53:33+00:00",
-    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-    "collected_at": "2026-11-29T17:50:40.652329+00:00"
-  },
-  {
-    "id": "f2334bf18e52fbfb61af",
-    "title": "Выехал на встречку: в Новосибирской области столкнулись две фуры, один водитель погиб - Om1 Новосибирск",
-    "summary": "Выехал на встречку: в Новосибирской области столкнулись две фуры, один водитель погиб Om1 Новосибирск",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa0V4TThnMlk1R0xjd2hRNGpBTWlualJoYmpFenRCNzJ1U2xkbVRON2xtZlZrbEFrcGhtRHMyWGhya0EtZ0NRcEhDYVJrR1lvb3ZlcnY0bV9EdjZMZnNzS0NLSDJQUnpGeEVxbC14MjhFRGhBenptSXNUM2dhQmY5dUw1b2FtelVBRzZvMTFzWEI4TWE1Y2U4cEM4ZFhYTFdIOVJjeldWR0NnWEtPWUZSeUFjZlZabVh5cTFnZzNqR1cyLWRWNTFVdjMzaWZBSFJtRUhWRlF3N1ltdw?oc=5",
-    "source": "Om1 Новосибирск",
-    "category": "Новосибирская область",
-    "published_at": "2026-11-25T01:40:00+00:00",
-    "image": "",
-    "collected_at": "2026-11-25T02:27:23.405155+00:00"
   }
 ]
